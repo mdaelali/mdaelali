@@ -30,4 +30,4 @@ I'm a CS student from Azerbaijan. I build software I'd actually use myself.
 
 ### Reach me
 
-📫 [mdael.ali2010@gmail.com](mailto:mdael.ali2010@gmail.com) · 🌐 [alihasanli.com](https://alihasanli.com)
+📫 [alihasanli1905@gmail.com](mailto:alihasanli1905@gmail.com) · 🌐 [alihasanli.com](https://alihasanli.com)
