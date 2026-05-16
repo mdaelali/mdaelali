@@ -1,16 +1,33 @@
-## Hi there 👋
+### Hi, I'm Ali 👋
 
-<!--
-**mdaelali/mdaelali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a CS student from Azerbaijan. I build software I'd actually use myself.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm shipping right now
+
+**🔗 [Technical Resource Hub](https://github.com/mdaelali/technical-resource-hub)** — a single workspace for CS study. Documentation cards across Algorithms / Logic Problems / Exam Prep, a real online compiler that runs **Java, Python, and C++** via Judge0, per-user accounts with email auth, and a study-streak counter that updates automatically as you study.
+
+→ Live: **[alihasanli.com](https://alihasanli.com)**
+→ Story: [Why I built this](https://github.com/mdaelali/technical-resource-hub#why-i-built-this)
+
+---
+
+### How I think about software
+
+- **Specific beats abstract.** A real bug fixed teaches more than another generic feature.
+- **Less, but better.** I cut features before adding new ones.
+- **The user is the spec.** If the first 30 seconds aren't obvious, the design is wrong.
+
+---
+
+### Stack
+
+**Most:** React · Vite · Tailwind · Supabase · Java · Python · C++
+**Learning right now:** SQL function security, row-level security, production auth flows, performance on weak devices
+
+---
+
+### Reach me
+
+📫 [mdael.ali2010@gmail.com](mailto:mdael.ali2010@gmail.com) · 🌐 [alihasanli.com](https://alihasanli.com)
